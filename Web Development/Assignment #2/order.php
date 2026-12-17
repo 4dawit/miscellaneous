@@ -291,8 +291,8 @@
             }
             endif
         ?>
-        <footer>&copy; Copyright 2024. Dawit Alemu.</footer>
-        <!-- Dawit Alemu -->
+        <footer>&copy; Copyright 2024. Dawit.</footer>
+        <!-- Dawit -->
         <!-- https://replit.com/@dalemu2/Assignment-2#order.php -->
     </body>
 </html>

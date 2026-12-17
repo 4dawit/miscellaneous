@@ -1,4 +1,4 @@
-'Dawit Alemu'
+'Dawit'
 'CIS 265 Spring 2023'
 'Midterm Project'
 
